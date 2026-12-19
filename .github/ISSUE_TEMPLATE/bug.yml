@@ -1,0 +1,54 @@
+name: Bug report
+description: Something in Hilka doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This is public.** Don't paste work code, repository names, paths, or screenshots you aren't allowed to share.
+
+        **Found a security problem?** Don't open an issue; [report it privately](https://github.com/luber/hilka-feedback/security/advisories/new).
+  - type: input
+    id: version
+    attributes:
+      label: Hilka version
+      description: Shown in Hilka › About Hilka (☰ › About Hilka on Windows and Linux).
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and version
+      placeholder: "macOS 15.2 / Windows 11 24H2 / Ubuntu 24.04"
+    validations:
+      required: true
+  - type: input
+    id: arch
+    attributes:
+      label: CPU architecture
+      placeholder: "arm64 / x86_64"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true

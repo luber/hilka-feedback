@@ -1,0 +1,42 @@
+name: Feature request
+description: An idea for something Hilka should do.
+labels: [feature]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This is public.** Don't paste work code, repository names, paths, or screenshots you aren't allowed to share. Please search existing issues first and add a 👍 if your idea is there.
+  - type: input
+    id: version
+    attributes:
+      label: Hilka version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and version
+      placeholder: "macOS 15.2 / Windows 11 24H2 / Ubuntu 24.04"
+    validations:
+      required: true
+  - type: input
+    id: arch
+    attributes:
+      label: CPU architecture
+      placeholder: "arm64 / x86_64"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you're trying to do
+      description: The problem or task, not just the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+    validations:
+      required: true
