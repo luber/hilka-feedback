@@ -11,6 +11,9 @@ here. This repository holds only issues.
 - **Security problem:** don't open an issue.
   [Report it privately](https://github.com/luber/hilka-feedback/security/advisories/new)
   instead. See [SECURITY.md](SECURITY.md).
+- **No GitHub account?** Write to
+  [feedback@hilka.dev](mailto:feedback@hilka.dev). E-mails aren't
+  published here.
 
 In Hilka you can also use **Help › Report a Bug…** or **Request a
 Feature…** (☰ on Windows and Linux). They open the same forms with your
